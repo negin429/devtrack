@@ -101,6 +101,8 @@ flowchart LR
         U18(["UC-18 گزارش پیشرفت"])
         U19(["UC-19 بررسی مجوز دسترسی"])
         U20(["UC-20: ارسال اعلان"])
+
+ NS --- U20
     end
 
     PM --- U1
@@ -131,7 +133,7 @@ flowchart LR
     TM --- U16
     TM --- U17
 
-    NS --- U20
+   
 
     U6 -.->|include| U7
     U6 -.->|include| U8

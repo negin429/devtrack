@@ -102,7 +102,7 @@ flowchart LR
         U19(["UC-19 بررسی مجوز دسترسی"])
         U20(["UC-20: ارسال اعلان"])
 
- NS --- U20
+
     end
 
     PM --- U1
@@ -132,7 +132,7 @@ flowchart LR
     TM --- U15
     TM --- U16
     TM --- U17
-
+    NS --- U20
    
 
     U6 -.->|include| U7

@@ -15,6 +15,8 @@ DevTrack یک سامانه برای مدیریت پروژه‌ها و وظایف
 | [درخواست سیستم](specification/02-system-request.md) | تکمیل |
 | [تحلیل امکان‌سنجی](specification/03-feasibility.md) | تکمیل |
 | [منشور پروژه](specification/04-project-charter.md) | تکمیل |
+| [نمودار Use Case](specification/05-use-case-diagram.md) | تکمیل |
+| [سناریوهای کاربردی](specification/06-use-case-scenarios.md) | تکمیل |
 
 بیان مسئله
 
